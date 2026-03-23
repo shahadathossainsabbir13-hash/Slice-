@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slice Pizza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    
+    <!-- Logo -->
+    <div class="logo">
+          <a href="#"><img src="images/logo.png" alt="Slice Pizza Logo"></a>
+       </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Deals</a>
+      <a href="#">Locations</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <!-- CTA Button -->
+    <a href="#" class="cta-btn">Order Now</a>
+
+    <!-- Hamburger Menu -->
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+
+   
+
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-container">
+
+    <!-- Left Content -->
+    <div class="hero-content">
+      <h1>Hot. Fresh. Irresistible.</h1>
+      <p>Handcrafted pizzas made with premium ingredients and delivered straight to your door in 30 minutes.</p>
+
+      <div class="hero-buttons">
+        <a href="#" class="btn primary">Order Now</a>
+        <a href="#" class="btn secondary">View Menu</a>
+      </div>
+
+      <!-- Badges -->
+      <div class="hero-badges">
+        <span>⭐ 4.8 Rating</span>
+        <span>🚚 Free Delivery</span>
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1601924638867-3ec2a4b0b6f1" alt="Delicious Pizza">
+    </div>
+
+  </div>
+</section>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const nav = document.getElementById('nav');
+
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+  });
+</script>
+
+<section class="features">
+  <div class="features-container">
+
+    <h2>Why Choose Slice Pizza?</h2>
+    <p>Discover what makes our pizza the best in town — fresh ingredients, fast delivery, and irresistible flavors.</p>
+
+    <div class="features-grid">
+      
+      <!-- Feature 1 -->
+      <div class="feature-card">
+        <div class="feature-icon">🍅</div>
+        <h3>Fresh Ingredients</h3>
+        <p>We use only the freshest vegetables, meats, and cheeses for every pizza.</p>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="feature-card">
+        <div class="feature-icon">🔥</div>
+        <h3>Wood-Fired Oven</h3>
+        <p>Our signature wood-fired ovens give every pizza a perfect crust and smoky flavor.</p>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="feature-card">
+        <div class="feature-icon">🚀</div>
+        <h3>Fast Delivery</h3>
+        <p>Hot pizza delivered to your door in 30 minutes or less, guaranteed.</p>
+      </div>
+
+      <!-- Feature 4 -->
+      <div class="feature-card">
+        <div class="feature-icon">🧀</div>
+        <h3>Premium Cheese</h3>
+        <p>We use only premium, melty cheese that makes every bite delicious.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="menu">
+  <div class="menu-container">
+
+    <h2>Popular Picks</h2>
+    <p>Try our most loved pizzas, crafted to perfection.</p>
+
+    <div class="menu-grid">
+
+      <!-- Pizza Card 1 -->
+      <div class="menu-card">
+        <img src="images/pizza5.jpg" alt="Pepperoni Pizza">
+        <div class="menu-content">
+          <h3>Pepperoni Blast</h3>
+          <p>Loaded with spicy pepperoni & extra cheese.</p>
+          <div class="menu-bottom">
+            <span>499Tk.</span>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza Card 2 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65" alt="BBQ Chicken Pizza">
+        <div class="menu-content">
+          <h3>BBQ Chicken</h3>
+          <p>Grilled chicken with smoky BBQ sauce.</p>
+          <div class="menu-bottom">
+            <span>599Tk.</span>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza Card 3 -->
+      <div class="menu-card">
+        <img src="images/vaggie.png" alt="Veggie Pizza">
+        <div class="menu-content">
+          <h3>Veggie Supreme</h3>
+          <p>Fresh veggies with a cheesy base.</p>
+          <div class="menu-bottom">
+            <span>399Tk.</span>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza Card 4 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143" alt="Cheese Pizza">
+        <div class="menu-content">
+          <h3>Cheese Lover’s</h3>
+          <p>Loaded with premium melted cheese.</p>
+          <div class="menu-bottom">
+            <span>499Tk.</span>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- View More Button -->
+    <div class="menu-cta">
+      <a href="#">View Full Menu</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="offers">
+  <div class="offers-container">
+
+    <h2>Limited-Time Deals</h2>
+    <p>Don’t miss out on these exclusive offers!</p>
+
+    <div class="offer-card">
+      
+      <!-- Left Content -->
+      <div class="offer-content">
+        <h3>Buy 1 Get 1 Free 🍕</h3>
+        <p>Order any large pizza and get another one absolutely free. Today only!</p>
+
+        <!-- Countdown -->
+        <div class="countdown" id="countdown">
+          <div><span id="hours">00</span><small>Hrs</small></div>
+          <div><span id="minutes">00</span><small>Min</small></div>
+          <div><span id="seconds">00</span><small>Sec</small></div>
+        </div>
+
+        <a href="#" class="offer-btn">Grab Deal Now</a>
+      </div>
+
+      <!-- Right Image -->
+      <div class="offer-image">
+        <img src="images/pizza5.jpg" alt="Pizza Offer">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<script>
+  // Countdown Timer (2 hours example)
+  let endTime = new Date().getTime() + (2 * 60 * 60 * 1000);
+
+  function updateCountdown() {
+    let now = new Date().getTime();
+    let distance = endTime - now;
+
+    if (distance < 0) return;
+
+    let hours = Math.floor((distance / (1000 * 60 * 60)));
+    let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("hours").innerText = String(hours).padStart(2, '0');
+    document.getElementById("minutes").innerText = String(minutes).padStart(2, '0');
+    document.getElementById("seconds").innerText = String(seconds).padStart(2, '0');
+  }
+
+  setInterval(updateCountdown, 1000);
+</script>
+
+<section class="location">
+  <div class="location-container">
+
+    <!-- Left Content -->
+    <div class="location-content">
+      <h2>Fast Delivery Near You</h2>
+      <p>Enter your location to check delivery availability and get your pizza hot & fresh.</p>
+
+      <!-- Input Box -->
+      <div class="location-input">
+        <input type="text" placeholder="Enter your address...">
+        <button>Check</button>
+      </div>
+
+      <!-- Info -->
+      <div class="delivery-info">
+        <div>
+          <strong>🚚 Delivery Time</strong>
+          <span>25–30 mins</span>
+        </div>
+        <div>
+          <strong>📍 Coverage</strong>
+          <span>City-wide delivery</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Map/Image -->
+    <div class="location-map">
+      <img src="images/map.jpg" alt="Map location">
+    </div>
+
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="reviews-container">
+
+    <h2>What Our Customers Say</h2>
+    <p>Real reviews from happy pizza lovers 🍕</p>
+
+    <div class="reviews-grid">
+
+      <!-- Review 1 -->
+      <div class="review-card">
+        <div class="review-top">
+          <img src="images/jamam.png" alt="User">
+          <div>
+            <h4>Jubayer Sikder Jamam</h4>
+            <span>⭐⭐⭐⭐⭐</span>
+          </div>
+        </div>
+        <p>"Best pizza I've ever had! Super fresh and delivered really fast."</p>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-card">
+        <div class="review-top">
+          <img src="images/rahat.jpg" alt="User">
+          <div>
+            <h4>Mahbubur Rahman Rahat</h4>
+            <span>⭐⭐⭐⭐⭐</span>
+          </div>
+        </div>
+        <p>"Absolutely delicious! The cheese and crust were perfect."</p>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-card">
+        <div class="review-top">
+          <img src="images/rifat.jpg" alt="User">
+          <div>
+            <h4>Minhazur Rahman Rifat</h4>
+            <span>⭐⭐⭐⭐⭐</span>
+          </div>
+        </div>
+        <p>"Fast delivery and amazing taste. Highly recommend Slice Pizza!"</p>
+      </div>
+
+      <!-- Review 4 -->
+      <div class="review-card">
+        <div class="review-top">
+          <img src="images/siam.jpg" alt="User">
+          <div>
+            <h4>Siam Hossain</h4>
+            <span>⭐⭐⭐⭐⭐</span>
+          </div>
+        </div>
+        <p>"My go-to place for pizza. Always fresh, hot, and satisfying."</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="contact">
+  <div class="contact-container">
+
+    <!-- Left: Contact Form -->
+    <div class="contact-form">
+      <h2>Contact Us</h2>
+      <p>Have questions or feedback? We'd love to hear from you!</p>
+
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Right: Contact Info -->
+    <div class="contact-info">
+      <h2>Our Shop</h2>
+
+      <div class="info-item">
+        <strong>📍 Address</strong>
+        <span>Shahid Abdul Aziz Sharak,Nadda,Vatara,Dhaka-1229</span>
+      </div>
+
+      <div class="info-item">
+        <strong>📞 Phone</strong>
+        <span>+880 1234 567890</span>
+      </div>
+
+      <div class="info-item">
+        <strong>📧 Email</strong>
+        <span>support@slicepizza.com</span>
+      </div>
+
+      <div class="info-item">
+        <strong>⏰ Hours</strong>
+        <span>10:00 AM – 11:00 PM</span>
+      </div>
+
+      <!-- Map -->
+      <div class="contact-map">
+        <img src="images/map.jpg" alt="Map">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h2 class="logo">🍕 Slice</h2>
+      <p>Serving hot, fresh, and delicious pizza straight to your doorstep.</p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Deals</a></li>
+        <li><a href="#">Locations</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>Support</h3>
+      <ul>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Social Icons -->
+    <div class="footer-col">
+      <h3>Follow Us</h3>
+
+      <div class="socials">
+        <a href="#"><img src="images/fb.png" alt="Facebook"></a>
+        <a href="#"><img src="images/inst.png" alt="Instagram"></a>
+        <a href="#"><img src="images/x.png" alt="X"></a>
+        <a href="#"><img src="images/yt.png" alt="YouTube"></a>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Slice Pizza. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
